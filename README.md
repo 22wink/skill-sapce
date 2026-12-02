@@ -48,7 +48,11 @@ skill-sapce/
 │       ├── patterns.md
 │       └── demo.html
 ├── frontend/
-│   └── .gitkeep
+│   └── frontend-adr/         # 前端架构决策记录（ADR）
+│       ├── SKILL.md
+│       ├── template.md
+│       ├── examples.md
+│       └── reference.md
 ├── backend/
 │   └── .gitkeep
 ├── devops/
@@ -80,6 +84,7 @@ skill-sapce/
 | `ui/` | [`feedback-states`](./ui/feedback-states/) | 操作反馈模式库 | 加载骨架、Toast、乐观更新、空状态、错误重试、按钮忙态、危险确认/滑满确认、页顶 Banner、Undo 倒计时 |
 | `ui/` | [`feed-loading`](./ui/feed-loading/) | 信息流 / 商品列表加载（12 模式） | 骨架扫光、预加载接卡、下拉刷新、瀑布流、双列错峰、筛选重载、Tab 保活、失败条、底骨架、粘性分类、回顶、悬停预取 |
 | `ui/` | [`data-table-interactions`](./ui/data-table-interactions/) | 表格操作交互 | 行选/连选、批量条、排序筛选 chip、列宽、冻结列、就地编辑、密度、键盘（焦点/滚动分离）、删除 Undo |
+| `frontend/` | [`frontend-adr`](./frontend/frontend-adr/) | 前端架构决策记录（ADR） | 新功能/改老逻辑时的技术选型、核心依赖引入替换、反向决策「不做 X」、架构评审、提到 ADR |
 
 ## 安装到 Cursor
 
