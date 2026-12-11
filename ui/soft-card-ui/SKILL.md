@@ -3,10 +3,14 @@ name: soft-card-ui
 description: >-
   Applies a cross-platform Soft Card UI system (large-radius cards, high-contrast
   action surfaces, pastel status pills, map+floating detail sheets, floating pill
-  nav) derived from modern logistics/tracking app design language. Use when the
-  user asks to build or restyle UI with soft-card / logistics-app aesthetics,
-  tracking dashboards, delivery-style screens, or wants this look on mobile, web,
-  or desktop.
+  nav) derived from modern logistics/tracking app design language.
+  跨端 Soft Card 设计系统：大圆角卡片、高对比操作面、柔和状态胶囊、
+  地图＋悬浮详情面板、悬浮胶囊导航，源自现代物流/配送类 App 的设计语言。
+  触发：soft card / 大圆角卡片 / 卡片式 UI / 物流 App 风格 / 配送 App 风格 /
+  追踪页 / 运单追踪 / 地图页 / 悬浮详情面板 / 底部抽屉 / 胶囊导航 /
+  状态胶囊 / 重新设计界面皮肤。Use when the user asks to build or restyle UI
+  with soft-card / logistics-app aesthetics, tracking dashboards,
+  delivery-style screens, or wants this look on mobile, web, or desktop.
 ---
 
 # Soft Card UI（跨端设计系统）

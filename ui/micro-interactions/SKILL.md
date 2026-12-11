@@ -5,6 +5,12 @@ description: >-
   background-fill progress, horizontal accordion, under-tray expand, finger-follow
   icon magnify row, pull-down summary capsule, swipe-to-dismiss with undo,
   shared-element list-to-detail morph, and long-press progress-ring confirm.
+  手势微交互组件：重叠卡片散开、底色填充进度、横向手风琴、组件托盘展开、
+  跟手放大图标行、下拉摘要胶囊、甩出删除（可撤销）、共享元素列表→详情转场、
+  长按进度环确认。
+  触发：微交互 / 手势交互 / 重叠散开 / 卡片堆叠 / 填充进度 / 横向手风琴 /
+  组件托盘 / 底部托盘 / 跟手放大 / 图标放大 / 下拉摘要 / 下拉展开 /
+  滑动删除 / 甩出删除 / 共享元素 / 转场动画 / 长按确认 / 长按进度环。
   Use when the user asks for overlapping arrangement, fill-width progress,
   horizontal accordion, component tray, finger-follow scale icons, pull-down
   expand summary, swipe delete, shared element transition, hold-to-confirm ring,
