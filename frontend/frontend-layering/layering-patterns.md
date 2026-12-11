@@ -346,11 +346,9 @@ export function OrderListPage() {
 
 ## 2. 依赖矩阵的执行方式
 
-完整 lint 配置（含目录映射、Angular / SvelteKit 变体）见
-[framework-mapping.md §10](framework-mapping.md#10-依赖矩阵的-lint-落地)。这里只给最小可用版：
-
 **三档方案，从零依赖到完整矩阵**（oxlint / ESLint / Vite+ 都有对应写法）：
 完整配置见 [framework-mapping.md §10](framework-mapping.md#10-依赖矩阵的-lint-落地)。
+这里只给最小可用版：
 
 ```js
 // 完整矩阵（ESLint / oxlint jsPlugins 通用核心）
