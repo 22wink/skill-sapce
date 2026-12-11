@@ -44,14 +44,30 @@ skill-sapce/
 │   │   ├── patterns.md
 │   │   └── demo.html
 │   └── data-table-interactions/  # 表格操作交互
+│   │   ├── SKILL.md
+│   │   ├── patterns.md
+│   │   └── demo.html
+│   ├── accessibility-compliance/  # 无障碍（WCAG / ARIA / 焦点 / 播报）
+│   │   ├── SKILL.md
+│   │   ├── wcag-2.2-checklist.md
+│   │   ├── aria-patterns.md
+│   │   └── mobile-a11y.md
+│   └── responsive-design/     # 响应式（断点 / 容器查询 / 流式 / 双轨）
+│       ├── SKILL.md
+│       ├── container-queries.md
+│       ├── fluid-and-grid.md
+│       └── responsive-tables-and-images.md
+├── frontend/
+│   ├── frontend-adr/         # 前端架构决策记录（ADR）
+│   │   ├── SKILL.md
+│   │   ├── template.md
+│   │   ├── examples.md
+│   │   └── reference.md
+│   └── component-encapsulation/  # 组件封装与分层（bulletproof-react + wshobson/agents）
 │       ├── SKILL.md
 │       ├── patterns.md
-│       └── demo.html
-├── frontend/
-│   └── frontend-adr/         # 前端架构决策记录（ADR）
-│       ├── SKILL.md
-│       ├── template.md
-│       ├── examples.md
+│       ├── composition-patterns.md
+│       ├── tokens-and-theming.md
 │       └── reference.md
 ├── backend/
 │   └── .gitkeep
@@ -84,7 +100,10 @@ skill-sapce/
 | `ui/` | [`feedback-states`](./ui/feedback-states/) | 操作反馈模式库 | 加载骨架、Toast、乐观更新、空状态、错误重试、按钮忙态、危险确认/滑满确认、页顶 Banner、Undo 倒计时 |
 | `ui/` | [`feed-loading`](./ui/feed-loading/) | 信息流 / 商品列表加载（12 模式） | 骨架扫光、预加载接卡、下拉刷新、瀑布流、双列错峰、筛选重载、Tab 保活、失败条、底骨架、粘性分类、回顶、悬停预取 |
 | `ui/` | [`data-table-interactions`](./ui/data-table-interactions/) | 表格操作交互 | 行选/连选、批量条、排序筛选 chip、列宽、冻结列、就地编辑、密度、键盘（焦点/滚动分离）、删除 Undo |
+| `ui/` | [`accessibility-compliance`](./ui/accessibility-compliance/) | 无障碍（WCAG 2.2 / ARIA / 焦点 / 播报） | 加 ARIA、键盘导航、焦点陷阱与还原、读屏播报、表单错误关联、对比度/触控尺寸、移动端 VoiceOver/TalkBack、a11y 审计 |
+| `ui/` | [`responsive-design`](./ui/responsive-design/) | 响应式布局（断点 / 容器查询 / 流式） | 定断点、组件级自适应、`clamp()` 流式字号、`100dvh`、表格双轨（桌面表 + 移动卡片）、窄屏溢出、双滚动条 |
 | `frontend/` | [`frontend-adr`](./frontend/frontend-adr/) | 前端架构决策记录（ADR） | 新功能/改老逻辑时的技术选型、核心依赖引入替换、反向决策「不做 X」、架构评审、提到 ADR |
+| `frontend/` | [`component-encapsulation`](./frontend/component-encapsulation/) | 组件封装、组合形态与 token 边界（融合 bulletproof-react + wshobson/agents） | 新建/重构组件、props 爆炸、抽共享组件库、封装 Element Plus/antd、自研 Tabs/Dialog、组件库 token 与主题、提到组件封装/compound component/headless/Storybook |
 
 ## 安装到 Cursor
 
