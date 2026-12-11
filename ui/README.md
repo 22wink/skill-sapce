@@ -36,3 +36,5 @@
 | [`feedback-states`](./feedback-states/) | 操作反馈模式 | [`demo.html`](./feedback-states/demo.html) 等 |
 | [`feed-loading`](./feed-loading/) | 列表加载编排（骨架/预加载/刷新/瀑布流/筛选/Tab/失败条/吸顶/回顶/预取等 12 模式） | [`demo.html`](./feed-loading/demo.html) |
 | [`data-table-interactions`](./data-table-interactions/) | 表格操作交互（含键盘焦点/滚动分离） | [`demo.html`](./data-table-interactions/demo.html) |
+| [`accessibility-compliance`](./accessibility-compliance/) | 无障碍：键盘、焦点、ARIA、播报、对比度 | 无独立 demo（清单文档） |
+| [`responsive-design`](./responsive-design/) | 响应式：断点、容器查询、流式、双轨表格 | 无独立 demo（配方文档） |
