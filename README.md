@@ -217,5 +217,12 @@ npx skills add 22wink/skill-sapce/ui/soft-card-ui --agent cursor
 
 ## 上游
 
-- Remote: <git@github.com>:22wink/skill-sapce.git
+- Remote: `git@github.com:22wink/skill-sapce.git`
 - Branch: `main`
+
+## 许可
+
+[MIT](./LICENSE) © 2026 22wink
+
+可自由用于商业项目、修改、再分发；保留版权声明即可。第三方素材（如引用自
+`bulletproof-react`、`wshobson/agents` 等上游的约定）遵循其各自许可。
