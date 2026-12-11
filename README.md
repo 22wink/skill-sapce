@@ -10,7 +10,7 @@
 | ------ | -------- |
 | `ui/` | 设计系统、视觉语言、布局模式、动效规范；**demo 仅为示意，落地需适配项目组件库/设计风格**（见 [`ui/README.md`](./ui/README.md)） |
 | `frontend/` | 前端工程：框架约定、组件写法、样式工程 |
-| `backend/` | 后端 / API / 数据模型 |
+| `backend/` | 后端 / API / 数据模型 / 迁移 / 可靠性（见 [`backend/README.md`](./backend/README.md)） |
 | `devops/` | CI、部署、环境、运维脚本 |
 | `workflow/` | 通用开发流程：PR、commit、review、会话交接 |
 | `product/` | 产品 / 需求 / 文档协作 |
@@ -63,14 +63,26 @@ skill-sapce/
 │   │   ├── template.md
 │   │   ├── examples.md
 │   │   └── reference.md
-│   └── component-encapsulation/  # 组件封装与分层（bulletproof-react + wshobson/agents）
+│   ├── component-encapsulation/  # 组件封装（bulletproof-react + wshobson/agents）
+│   │   ├── SKILL.md
+│   │   ├── patterns.md
+│   │   ├── composition-patterns.md
+│   │   ├── tokens-and-theming.md
+│   │   └── reference.md
+│   └── frontend-layering/    # 分层与数据流（框架无关主干 + 各框架写法对照）
 │       ├── SKILL.md
-│       ├── patterns.md
-│       ├── composition-patterns.md
-│       ├── tokens-and-theming.md
-│       └── reference.md
+│       ├── framework-mapping.md
+│       └── layering-patterns.md
 ├── backend/
-│   └── .gitkeep
+│   ├── README.md             # 与后端 skill 的对称关系、铁律、上游参考
+│   ├── backend-layering/     # Handler→Logic→Repo→Model 分层与依赖方向
+│   │   └── SKILL.md
+│   ├── api-design/           # 接口契约、响应体、错误码、分页、幂等
+│   │   └── SKILL.md
+│   ├── db-migrations/        # 迁移文件、幂等 SQL、大表变更、回滚
+│   │   └── SKILL.md
+│   └── reliability/          # 日志、trace、指标/SLO、超时重试、降级
+│       └── SKILL.md
 ├── devops/
 │   └── .gitkeep
 ├── workflow/
@@ -103,7 +115,12 @@ skill-sapce/
 | `ui/` | [`accessibility-compliance`](./ui/accessibility-compliance/) | 无障碍（WCAG 2.2 / ARIA / 焦点 / 播报） | 加 ARIA、键盘导航、焦点陷阱与还原、读屏播报、表单错误关联、对比度/触控尺寸、移动端 VoiceOver/TalkBack、a11y 审计 |
 | `ui/` | [`responsive-design`](./ui/responsive-design/) | 响应式布局（断点 / 容器查询 / 流式） | 定断点、组件级自适应、`clamp()` 流式字号、`100dvh`、表格双轨（桌面表 + 移动卡片）、窄屏溢出、双滚动条 |
 | `frontend/` | [`frontend-adr`](./frontend/frontend-adr/) | 前端架构决策记录（ADR） | 新功能/改老逻辑时的技术选型、核心依赖引入替换、反向决策「不做 X」、架构评审、提到 ADR |
-| `frontend/` | [`component-encapsulation`](./frontend/component-encapsulation/) | 组件封装、组合形态与 token 边界（融合 bulletproof-react + wshobson/agents） | 新建/重构组件、props 爆炸、抽共享组件库、封装 Element Plus/antd、自研 Tabs/Dialog、组件库 token 与主题、提到组件封装/compound component/headless/Storybook |
+| `frontend/` | [`component-encapsulation`](./frontend/component-encapsulation/) | 组件封装与组合形态（融合 bulletproof-react + wshobson/agents） | 新建/重构组件、props 爆炸、抽共享组件库、封装 Element Plus/antd、自研 Tabs/Dialog、组件库 token 与主题、提到组件封装/compound component/headless/Storybook |
+| `frontend/` | [`frontend-layering`](./frontend/frontend-layering/) | 分层与数据流（框架无关主干 + Vue/React/Svelte/Angular 写法对照） | 代码放哪个文件、业务逻辑能不能写在组件文件里、组件里能不能发请求、状态归谁管、依赖方向、组件太胖、composable/hook 边界、store 滥用 |
+| `backend/` | [`backend-layering`](./backend/backend-layering/) | Handler→Logic→Repo→Model 分层、依赖矩阵、内存适配器测试 | 新增接口/功能落点、controller 变胖、repo 里写业务、依赖循环、单测要连库 |
+| `backend/` | [`api-design`](./backend/api-design/) | 接口契约、统一响应体、错误码、分页、幂等、版本兼容 | 加/改接口、定响应结构、加错误码、设计分页、处理幂等、前后端联调契约 |
+| `backend/` | [`db-migrations`](./backend/db-migrations/) | 迁移文件、幂等 SQL、大表变更、回滚、评审清单 | 写 SQL、建表改表、加索引、字段回填、发版合包、回滚预案 |
+| `backend/` | [`reliability`](./backend/reliability/) | 日志/trace/指标/SLO、超时重试、熔断降级、优雅关闭 | 加日志监控、接下游、写重试、排查偶发超时与雪崩、定告警 |
 
 ## 安装到 Cursor
 

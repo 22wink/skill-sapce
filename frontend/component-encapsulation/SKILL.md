@@ -182,6 +182,7 @@ props 越加越多时，先换**形态**，别再换 prop：
 | 关心什么 | 用哪个 skill |
 | ---------- | -------------- |
 | 组件**封装/落点/API/组合形态** | 本 skill |
+| **文件之间**的依赖方向、业务逻辑放哪、状态归属、请求在哪发 | `frontend-layering`（本 skill 只管单个组件内部，不管跨文件数据流） |
 | 视觉语言、色板、字号阶梯、动效规范 | `ui/*`（本 skill 只在 [tokens-and-theming.md](tokens-and-theming.md) 锁边界） |
 | 交互手感、状态机、动效阈值 | `ui/feedback-states`、`ui/micro-interactions` |
 | 表格/表单的具体交互模式 | `ui/data-table-interactions`、`ui/feedback-states` |
@@ -189,3 +190,7 @@ props 越加越多时，先换**形态**，别再换 prop：
 | 技术选型是否该拍板留痕 | `frontend-adr` |
 
 本 skill 只管**结构与契约**；皮肤与动效不在这里定义（`ui/` 的 demo ≠ 业务皮肤）。
+
+> **与 `frontend-layering` 的分界**：落点阶梯（"组件放哪一层目录"）在本 skill；
+> 但「这段**逻辑**该放 views / composable / api / store」属于 `frontend-layering`。
+> 遇到「组件里能不能写请求」「loading 归谁管」这类问题，切到 `frontend-layering`。
