@@ -5,8 +5,14 @@ description: >-
   reveal, one-viewport prefetch infinite scroll with bouncing dots and conveyor
   card append, pull-to-refresh, masonry shortest-column insert, dual-column
   staggered enter, filter reload via skeleton, tab keep-alive scroll restore,
-  footer error retry without clearing list, bottom-only skeleton for new pages,
+  footer load-more retry without clearing list, bottom-only skeleton for new pages,
   sticky category headers, back-to-top FAB, and hover prefetch for detail.
+  信息流与商品列表加载编排：同构骨架扫光、首屏一屏预拔无限滚动（跳点＋传送带接卡）、
+  下拉刷新、瀑布流最短列插入、双列错峰浮现、筛选后骨架重载、Tab 保活与滚动还原、
+  底部加载失败重试不清空列表、新页仅底部骨架、吸顶分类、回顶按钮、悬停预取详情。
+  触发：信息流加载 / 列表加载 / 无限滚动 / 上拉加载 / 分页加载 / 下拉刷新 /
+  骨架屏 / 骨架扫光 / 瀑布流 / 双列 / 筛选重载 / Tab 切换回原位置 / Tab 保活 /
+  加载更多失败 / 触底重试 / 吸顶分类 / 吸顶表头 / 回到顶部 / 悬停预取。
   Use when the user asks for feed loading, infinite product list, pull refresh,
   waterfall insert, filter reload, tab keep-alive, load-more error bar, sticky
   section headers, back to top, or hover prefetch.

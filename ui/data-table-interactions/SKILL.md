@@ -4,9 +4,14 @@ description: >-
   Builds satisfying data-table operation patterns: row select with Shift/Ctrl,
   floating batch action bar, column sort and resize, sticky columns, filter chips,
   inline cell edit, density toggle, keyboard navigation (focus host vs scrollport),
-  and delete with undo. Use when the user asks for table UX, data grid interactions,
-  spreadsheet-like selection, batch toolbar, column freeze, inline edit, arrow-key
-  row focus, or table micro-interactions.
+  and delete with undo. 表格操作交互：勾选与连选（Shift/Ctrl）、批量操作条、
+  列排序与列宽拖拽、冻结列、筛选 chip、单元格就地编辑、密度切换、
+  键盘导航（焦点容器与滚动容器分离）、删除撤销。
+  触发：表格交互 / 数据表格 / data grid / 表格勾选 / 连选 / 批量操作 / 批量条 /
+  列宽 / 冻结列 / 列固定 / 就地编辑 / 行内编辑 / 排序 / 筛选 chip / 密度 /
+  表格键盘 / 表格删除撤销。Use when the user asks for table UX, data grid
+  interactions, spreadsheet-like selection, batch toolbar, column freeze,
+  inline edit, arrow-key row focus, or table micro-interactions.
 ---
 
 # Data Table Interactions（表格操作交互）

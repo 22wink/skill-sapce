@@ -4,7 +4,13 @@ description: >-
   Designs operation-feedback UI patterns: loading skeletons, button busy/lock,
   optimistic updates, success and error toasts/snackbars, empty states, inline
   errors, retry recovery, destructive confirm dialogs, persistent page banners,
-  and undo countdown windows. Use when the user asks for loading feedback,
+  and undo countdown windows. 操作反馈状态设计：加载骨架、按钮忙态与防重、
+  乐观更新、成功/失败 Toast、空状态、表单内联错误、失败重试、危险操作确认对话框、
+  常驻页顶 Banner、Undo 倒计时窗口。
+  触发：操作反馈 / 加载骨架 / 按钮 loading / 按钮忙态 / 防重复提交 /
+  乐观更新 / Toast / 轻提示 / 消息提示 / 空状态 / 空数据 / 表单错误提示 /
+  重试 / 危险操作确认 / 二次确认 / 删除确认 / 滑满确认 / 页顶告警 / Banner /
+  撤销 / Undo / 倒计时撤销。Use when the user asks for loading feedback,
   skeleton screens, toast/snackbar, optimistic UI, empty state, error retry,
   submit locking, confirm before delete, alert banner, undo timer, or any
   post-action user feedback.
