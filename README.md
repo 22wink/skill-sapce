@@ -86,7 +86,11 @@ skill-sapce/
 ├── devops/
 │   └── .gitkeep
 ├── workflow/
-│   └── .gitkeep
+│   ├── pstack-LICENSE    # reframe / sharpen 上游 MIT 许可（Lauren Tan）
+│   ├── reframe/          # 补齐领域术语与遗漏约束后重写需求
+│   │   └── SKILL.md
+│   └── sharpen/          # 让任务更深，而不是更大
+│       └── SKILL.md
 ├── product/
 │   └── .gitkeep
 └── tools/
@@ -121,6 +125,8 @@ skill-sapce/
 | `backend/` | [`api-design`](./backend/api-design/) | 接口契约、统一响应体、错误码、分页、幂等、版本兼容 | 加/改接口、定响应结构、加错误码、设计分页、处理幂等、前后端联调契约 |
 | `backend/` | [`db-migrations`](./backend/db-migrations/) | 迁移文件、幂等 SQL、大表变更、回滚、评审清单 | 写 SQL、建表改表、加索引、字段回填、发版合包、回滚预案 |
 | `backend/` | [`reliability`](./backend/reliability/) | 日志/trace/指标/SLO、超时重试、熔断降级、优雅关闭 | 加日志监控、接下游、写重试、排查偶发超时与雪崩、定告警 |
+| `workflow/` | [`reframe`](./workflow/reframe/) | 教领域专家词汇、借邻近领域类比、重写需求描述 | 知道想要什么但讲不清楚、/reframe、补术语与遗漏约束 |
+| `workflow/` | [`sharpen`](./workflow/sharpen/) | 提示词磨刀石：让任务更深而非更大，再改写提示词 | /sharpen、打磨粗糙任务、补专家视角/一手材料/工具/外部验真 |
 
 ## 安装到 Cursor
 
@@ -219,6 +225,7 @@ npx skills add 22wink/skill-sapce/ui/soft-card-ui --agent cursor
 
 - Remote: `git@github.com:22wink/skill-sapce.git`
 - Branch: `main`
+- `workflow/reframe`、`workflow/sharpen`：来自 [cursor/plugins](https://github.com/cursor/plugins) 的 `pstack/skills/`（作者 Lauren Tan / poteto，MIT，见 [`workflow/pstack-LICENSE`](./workflow/pstack-LICENSE)）
 
 ## 许可
 
