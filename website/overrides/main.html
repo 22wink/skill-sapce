@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block content %}
+{% if page.file.src_uri.endswith('/demo.md') %}
+  {% set skill_name = page.file.src_uri.split('/')[-2] %}
+  {% set raw_url = '../demo.raw.html' %}
+  <h1>{{ skill_name }} · Demo 预览</h1>
+  <p>下方为可交互 Demo 示意；颜色、圆角、字体等视觉皮肤可按实际项目替换，状态机与交互契约建议保留。</p>
+  <p><a href="{{ raw_url }}">在新窗口打开原始 Demo</a></p>
+  <div style="overflow:hidden;border:1px solid var(--md-default-fg-color--lightest);border-radius:12px;background:#fff;">
+    <iframe src="{{ raw_url }}" title="{{ skill_name }} Demo" style="display:block;width:100%;height:900px;border:0;" loading="lazy"></iframe>
+  </div>
+{% else %}
+  {% set content = page.content %}
+  {% if page.meta and page.meta.name is defined %}
+    {# 剥离 Agent Skill 的 YAML frontmatter，同时保留正文 H1 作为页面标题 #}
+    {% set fm_end = content.find('</pre></div>') %}
+    {% if fm_end != -1 and content.startswith('<pre') %}
+      {% set content = content[content.find('>', content.find('<code')) + 1:fm_end] %}
+    {% endif %}
+    {% set first_p = content.find('</p>') %}
+    {% if content.strip().startswith('<p>') and first_p != -1 %}
+      {% set content = content[first_p + 4:] %}
+    {% endif %}
+    {% set content = content | trim %}
+  {% endif %}
+  {% if "<h1" not in content %}
+    <h1>{{ page.title | d(config.site_name, true) }}</h1>
+  {% endif %}
+  {{ content }}
+  {% include "partials/source-file.html" %}
+  {% include "partials/feedback.html" %}
+  {% include "partials/comments.html" %}
+{% endif %}
+{% endblock %}

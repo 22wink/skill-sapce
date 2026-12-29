@@ -1,0 +1,56 @@
+site_name: skill-sapce
+site_description: 个人 Agent Skills 仓库文档站
+site_url: https://22wink.github.io/skill-sapce/
+repo_url: https://github.com/22wink/skill-sapce
+repo_name: 22wink/skill-sapce
+docs_dir: docs
+site_dir: ../site
+exclude_docs: |
+  .gitkeep
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: zh
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+
+plugins:
+  - search:
+      lang:
+        - zh
+        - en
+
+hooks:
+  - hooks/fix_links.py
+  - hooks/demo_embed.py
+
+nav:
+  - 首页: README.md
+  - UI:
+      - 分类说明: skills/ui/README.md
+      - Soft Card UI: skills/ui/soft-card-ui/SKILL.md
+      - Micro Interactions: skills/ui/micro-interactions/SKILL.md
+      - Feedback States: skills/ui/feedback-states/SKILL.md
+      - Feed Loading: skills/ui/feed-loading/SKILL.md
+      - Data Table Interactions: skills/ui/data-table-interactions/SKILL.md
+      - Accessibility Compliance: skills/ui/accessibility-compliance/SKILL.md
+      - Responsive Design: skills/ui/responsive-design/SKILL.md
+  - Frontend:
+      - Frontend Layering: skills/frontend/frontend-layering/SKILL.md
+      - Component Encapsulation: skills/frontend/component-encapsulation/SKILL.md
+      - Frontend ADR: skills/frontend/frontend-adr/SKILL.md
+  - Backend:
+      - 分类说明: skills/backend/README.md
+      - Backend Layering: skills/backend/backend-layering/SKILL.md
+      - API Design: skills/backend/api-design/SKILL.md
+      - DB Migrations: skills/backend/db-migrations/SKILL.md
+      - Reliability: skills/backend/reliability/SKILL.md
+  - Workflow:
+      - Reframe: skills/workflow/reframe/SKILL.md
+      - Sharpen: skills/workflow/sharpen/SKILL.md
